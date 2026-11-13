@@ -1,0 +1,9 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J10,PinHeader_1x03_P2.54mm_Vertical,1,SERVO2,C42431788 (cut to length)
+J11,PinHeader_1x04_P2.54mm_Vertical,1,UART_LIDAR,C42431788 (cut to length)
+J12,PinHeader_1x06_P2.54mm_Vertical,1,GPIO,C42431788 (cut to length)
+J2,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,BATT 4xAA,C2908600
+J8,PinHeader_1x04_P2.54mm_Vertical,1,I2C_2,C42431788 (cut to length)
+J9,PinHeader_1x03_P2.54mm_Vertical,1,SERVO1,C42431788 (cut to length)
+SW3,SW_Slide_SPDT_Angled_CK_OS102011MA1Q,1,SK12D07VG4,C393937
+U6,ESP32-S3-WROOM-1_HandSolder,1,ESP32-S3-WROOM-1-N8R2,C2913204

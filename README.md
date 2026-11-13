@@ -4,7 +4,7 @@ A small robot controller board for learning ROS and micro-ROS. It was designed b
 
 ![Rosie v0.1, top side](docs/rosie-top.png)
 
-**Status: v0.1, not built or tested yet.** The design passes KiCad's ERC and DRC and was checked against the datasheets, but no board has been powered up. The first batch is ordered from JLCPCB, and this README will get a "what we got wrong" section once the boards arrive. Treat everything below as the plan, not as proven.
+**Status: v0.1, not built or tested yet.** The design passes KiCad's ERC and DRC and was checked against the datasheets, but no board has been powered up. The first batch is being ordered from JLCPCB, and this README will get a "what we got wrong" section once the boards arrive. Treat everything below as the plan, not as proven.
 
 ## What it is for
 
@@ -131,7 +131,7 @@ The board is built for **JLCPCB Economic assembly**, which means single-sided SM
 - recalculated the voltage dividers to values that exist as Basic resistors (3.3 V: 47 k / 15 k, 5 V: 15 k / 2 k),
 - accepted 14 Extended parts, because there is no Basic alternative for the ICs, USB-C connector, ZH connector, inductor, fuse, buzzer and RGB LED.
 
-The first order of five assembled boards came to roughly $112 before shipping and VAT, which is about $22 per board. More boards per order is the cheapest way to lower that, since the Extended-part fee is fixed.
+The first order of five assembled boards is quoted at roughly $112 before shipping and VAT, which is about $22 per board. More boards per order is the cheapest way to lower that, since the Extended-part fee is fixed.
 
 The ESP32 module, the pin headers, the XH battery connector and the slide switch are **hand-soldered**. The JST ZH motor connectors are through-hole too, but JLC solders them. The full list with LCSC numbers is in [PARTS.md](PARTS.md), including the checks against the datasheets.
 
@@ -167,7 +167,7 @@ The QR code at the top right links to our GitHub organization. It is drawn as si
 | `Rosie.kicad_pro`, `.kicad_sch`, `.kicad_pcb` | KiCad 10 project. Sheets: MCU, power input, power conversion, motor drivers, I/O peripherals, USB, debug |
 | `libs/` | project symbols, footprints and 3D models for the parts that KiCad's own libraries do not have |
 | `libs/3d-generator/` | script that generates the simplified 3D models (needs FreeCAD) |
-| `production/` | Gerbers (`Rosie.zip`), JLC BOM and position files |
+| `production/` | Gerbers (`Rosie.zip`), JLC BOM (`bom.csv`, only the parts JLC places), hand-soldered parts (`bom-handsolder.csv`, order these from LCSC yourself), position file |
 | `PARTS.md` | part numbers, datasheet checks, rail and GPIO tables |
 | `docs/` | pictures |
 
