@@ -167,7 +167,7 @@ The QR code at the top right links to our GitHub organization. It is drawn as si
 | `Rosie.kicad_pro`, `.kicad_sch`, `.kicad_pcb` | KiCad 10 project. Sheets: MCU, power input, power conversion, motor drivers, I/O peripherals, USB, debug |
 | `libs/` | project symbols, footprints and 3D models for the parts that KiCad's own libraries do not have |
 | `libs/3d-generator/` | script that generates the simplified 3D models (needs FreeCAD) |
-| `production/` | Gerbers (`Rosie.zip`), JLC BOM (`bom.csv`, only the parts JLC places), hand-soldered parts (`bom-handsolder.csv`, order these from LCSC yourself), position file |
+| `production/` | Gerbers (`Rosie.zip`), full BOM with every part including the through-hole ones (`bom.csv`), the hand-soldered subset (`bom-handsolder.csv`), position file for all parts |
 | `PARTS.md` | part numbers, datasheet checks, rail and GPIO tables |
 | `docs/` | pictures |
 

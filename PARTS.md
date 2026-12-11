@@ -12,7 +12,7 @@ Resistors and capacitors aren't listed: JLC matches them by value and package. R
 | Function | Part | LCSC | Symbol | Footprint |
 |---|---|---|---|---|
 | Motor driver ×2 | DRV8833PWPR | C50506 | `Driver_Motor:DRV8833PWP` | `Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.46x2.31mm_ThermalVias` |
-| 3.3 V buck (3–17 V in, 3 A, 100 % duty) | TPS62130ARGTR | C337502 | `Regulator_Switching:TPS62130A` | `Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias` |
+| 3.3 V buck (3–17 V in, 3 A, 100 % duty) | TPS62130ARGTR | C337502 (LCSC marketplace seller; non-A TPS62130RGTR C43590 also works, PG is unused) | `Regulator_Switching:TPS62130A` | `Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias` |
 | Servo eFuse (2 A, no OV clamp, auto-retry) | TPS259571DSGR | C471038 | `jlc:TPS259571DSG` | `Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm` |
 | Schottky ×3 (D6, D7: logic supply OR, battery / USB; D8: servo output clamp) | SS34 | C8678 (Basic) | `Diode:SS34` | `Diode_SMD:D_SMA` |
 | Resettable fuse (3 A hold / 5 A trip, 8 V) | ASMD1812-300 | C135366 | `Device:Polyfuse` | `Fuse:Fuse_1812_4532Metric` |
@@ -97,7 +97,7 @@ Looked up on 2026-11-05: all in stock and Economic-eligible. **Basic** parts cos
 | 4.7 nF | 0402 | C24 C48 | C1538 (50 V) | Basic |
 | 10 µF | 0603 | C1 | C19702 (10 V) | Basic |
 | 10 µF | 0805 | C22 C27 C31–C35 C39 C45 C46 C47 | C15850 (25 V, also covers C47's 16 V rule) | Basic |
-| 22 µF | 0805 | C17 C18 C21 C25 C26 C29 C30 C43 | C45783 (25 V) | Basic |
+| 22 µF | 0805 | C17 C18 C21 C25 C26 C29 C30 C43 | C20416420 (CCTC TCC0805X5R226M250FT, 25 V X5R; Samsung C45783 and Murata C86816 were out of stock 2026-11-17) | check |
 | 1 kΩ | 0402 | 21 parts (series, LED and pull resistors) | C11702 | Basic |
 | 10 kΩ | 0402 | R1 R2 R30 R33 R39 | C25744 | Basic |
 | 100 kΩ | 0402 | R14 R17 R41 | C25741 | Basic |
