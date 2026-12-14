@@ -100,7 +100,7 @@ Looked up on 2026-11-05: all in stock and Economic-eligible. **Basic** parts cos
 | 22 µF | 0805 | C17 C18 C21 C25 C26 C29 C30 C43 | C20416420 (CCTC TCC0805X5R226M250FT, 25 V X5R; Samsung C45783 and Murata C86816 were out of stock 2026-11-17) | check |
 | 1 kΩ | 0402 | 21 parts (series, LED and pull resistors) | C11702 | Basic |
 | 10 kΩ | 0402 | R1 R2 R30 R33 R39 | C25744 | Basic |
-| 100 kΩ | 0402 | R14 R17 R41 | C25741 | Basic |
+| 100 kΩ | 0402 | R14 R17 R41 R64 | C25741 | Basic |
 | 2 kΩ | 0402 | R28 | C4109 | Basic |
 | 15 kΩ | 0402 | R25 R27 | C25756 | Basic |
 | 47 kΩ | 0402 | R24 | C25792 | Basic |
@@ -158,7 +158,7 @@ The footprints were compared with the LCSC datasheet drawings and with EasyEDA's
 | IO17 / IO18 | ENC2_A / ENC2_B | quadrature encoder |
 | IO36 / IO35 | ENC3_A / ENC3_B | quadrature encoder |
 | IO41 / IO42 | ENC4_A / ENC4_B | quadrature encoder |
-| IO10 | MOT_EN | DRV8833 nSLEEP (internal pull-down: motors off during boot) |
+| IO10 | MOT_EN | DRV8833 nSLEEP (R64 100 kΩ pull-down, plus the DRV8833's internal 500 kΩ: motors off during boot) |
 | IO21 | MOT_FAULT | open drain, 10k pull-up, both drivers wired-OR |
 | IO8 / IO9 | I2C_SDA / I2C_SCL | Arduino default pins, 4.7k pull-ups |
 | IO11 / IO12 | SERVO1 / SERVO2 | LEDC 50 Hz PWM |

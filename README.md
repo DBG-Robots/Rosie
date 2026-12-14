@@ -107,7 +107,7 @@ The four expansion pins on J12 are labelled P1 to P4 on the board on purpose. We
 | IO17, IO18 | encoder 2 A, B |
 | IO36, IO35 | encoder 3 A, B |
 | IO41, IO42 | encoder 4 A, B |
-| IO10 | motor driver enable (internal pull-down, so motors stay off while the ESP32 boots) |
+| IO10 | motor driver enable (R64 pulls it low, so motors stay off while the ESP32 boots) |
 | IO21 | motor driver fault input (both drivers wired together) |
 | IO8, IO9 | I2C SDA, SCL |
 | IO11, IO12 | servo 1 and 2 PWM |
