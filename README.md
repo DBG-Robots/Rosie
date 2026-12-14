@@ -133,7 +133,7 @@ The board is built for **JLCPCB Economic assembly**, which means single-sided SM
 
 The first order of five assembled boards is quoted at roughly $112 before shipping and VAT, which is about $22 per board. More boards per order is the cheapest way to lower that, since the Extended-part fee is fixed.
 
-The ESP32 module, the pin headers, the XH battery connector and the slide switch are **hand-soldered**. The JST ZH motor connectors are through-hole too, but JLC solders them. The full list with LCSC numbers is in [PARTS.md](PARTS.md), including the checks against the datasheets.
+The ESP32 module has paste openings at the standard pad length, so it can go through the stencil and a hot plate with the other SMD parts; its longer pads and the hole in the ground pad still allow touching it up with an iron. The pin headers, the XH battery connector and the slide switch are **hand-soldered**. The JST ZH motor connectors are through-hole too, but JLC solders them. The full list with LCSC numbers is in [PARTS.md](PARTS.md), including the checks against the datasheets.
 
 ### Board and layout
 

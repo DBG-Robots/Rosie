@@ -36,7 +36,7 @@ Resistors and capacitors aren't listed: JLC matches them by value and package. R
 
 | Function | Part | LCSC | Symbol | Footprint |
 |---|---|---|---|---|
-| MCU module | ESP32-S3-WROOM-1-N8R2 | C2913204 | `RF_Module:ESP32-S3-WROOM-1` | `jlc:ESP32-S3-WROOM-1_HandSolder` (longer pads, no paste, solder hole in the ground pad) |
+| MCU module | ESP32-S3-WROOM-1-N8R2 | C2913204 | `RF_Module:ESP32-S3-WROOM-1` | `jlc:ESP32-S3-WROOM-1_HandSolder` (longer pads, paste at the standard pad length for stencil and hot plate, solder hole in the ground pad) |
 | Power slide switch (right-angle) | SK12D07VG4 | C393937 | `Switch:SW_SPDT` | `Button_Switch_THT:SW_Slide_SPDT_Angled_CK_OS102011MA1Q` |
 | Battery connector (keyed, 3 A) | XH-2A (JST XH 2-pin) | C2908600 | `Connector_Generic:Conn_01x02` | `Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical` |
 | Battery holder | flat 4×AA holder with leads + JST-XH 2-pin pigtail (pin 1 = +) | – (any shop) | – | – |
